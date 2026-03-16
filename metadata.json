@@ -1,0 +1,8 @@
+{
+  "name": "Faceless AI Video Engine",
+  "description": "Automated trending video generator and Instagram uploader using Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
